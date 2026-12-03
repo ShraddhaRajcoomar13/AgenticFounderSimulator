@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments & local dependencies
+.venv/
+venv/
+ENV/
+env/
+node_modules/
+
+# Environment variables & API keys (e.g., OPENAI_API_KEY)
+.env
+.env.*
+!.env.example
+
+# Generated repository discovery map (if generated dynamically)
+REPO_MAP.md
+
+# Audio / temporary runtime artifacts
+*.wav
+*.mp3
+*.ogg
+*.log
+*.tmp
+*.bak
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.whl
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
